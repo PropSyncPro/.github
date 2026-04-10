@@ -30,7 +30,7 @@ PropSyncPro is a SaaS platform purpose-built for futures traders managing multip
 |----------|----------|--------|
 | **Tradovate** | OAuth 2.0 + WebSocket | ✅ Approved Vendor (CID 10244) |
 | **Rithmic** | R\|Protocol API+ (Protocol Buffers) | ✅ Conformance Passed, Production Access Granted |
-| **TradingView** | Charting Libraries | 🔄 Integration In Progress |
+| **Advanced Charts** | Charting Libraries | 🔄 Integration In Progress |
 
 ### Copy Trading Engine *(In Development)*
 
